@@ -1,18 +1,19 @@
 # A Paixão (Segundo José)
 
 
-![](https://pub-c38593a6a54c4592b36b762dfb18e232.r2.dev/1000169468.jpg)
-
-
 *"Não se ama alguém que não ouve a mesma canção"*, dizia o poema de Carlos Tê, imortalizado na voz de Rui Veloso.
 
-Mas o José nunca concordou com essa ideia. E essa convicção reforçou-se quando conheceu a sua querida Elsa. Desde o início, percebeu que, em matéria de música, os dois estavam longe de tocar na mesma frequência. As kizombas dela tinham pouco em comum com as guitarras elétricas e os *riffs* de rock que enchiam os discos prediletos do José. 
+![](https://pub-c38593a6a54c4592b36b762dfb18e232.r2.dev/1000169468.jpg)
 
-Ainda assim, nunca fez disso um problema. Afinal, o amor não exige que se goste da mesma música. No máximo, exige alguma tolerância quando chega a hora de escolher o que toca no carro.
+Mas o José nunca concordou com essa ideia, principalmente quando conheceu a sua querida Elsa. Desde o início, percebeu que, em matéria de música, os dois não estavam na mesma frequência. As kizombas dela tinham pouco em comum com as guitarras elétricas e os *riffs* de rock que enchiam os discos prediletos do José. 
 
-O que realmente importava, pensavam eles, era partilharem os mesmos valores e terem sonhos que se complementassem. E foi assim que, ao longo de mais de duas décadas, construíram uma história feita de aventuras e muitos momentos felizes. Viajaram por ilhas paradisíacas,o que lhes permitiu colecionar memórias e experiências extraordinárias. Foram anos dourados, vividos com intensidade.
+Ainda assim, isso nunca foi um problema. Afinal, o amor não exige que se goste da mesma música. No máximo, exige alguma tolerância na hora de escolher o que toca no carro.
 
-Mas o tempo, esse companheiro de viagem que nunca pede licença, acaba por deixar marcas. Primeiro surgiram umas dores aqui, outras acolá. Depois, o corpo começou a dar sinais de desgaste, como uma velha máquina que, apesar de bem estimada, já não funciona com a mesma facilidade.
+O que realmente importava, pensavam eles, era partilharem os mesmos valores e terem sonhos que se complementassem. E foi assim que, ao longo de mais de duas décadas, construíram uma história feita de aventuras e muitos momentos felizes.
+
+Viajaram por ilhas paradisíacas, o que lhes permitiu colecionar memórias e experiências extraordinárias. Foram anos dourados, vividos com intensidade.
+
+Mas o tempo, esse companheiro de viagem que nunca pede licença, deixa sempre as suas marcas. Primeiro surgiram umas dores aqui, outras acolá. Depois, o corpo começou a dar sinais de desgaste, como uma velha máquina que, apesar de bem estimada, já não funciona com a mesma facilidade.
 
 Até que, num dia frio de outono, o José levou a Elsa ao hospital para uma intervenção cirúrgica. Teve de a confiar aos cuidados de alguém que lhe era completamente desconhecido. Mas, pensou que, se o médico passou tantos anos a queimar pestanas, alguma coisa há de saber sobre o corpo humano.
 
@@ -28,7 +29,7 @@ Já cá fora do hospital, voltou-lhe à memória o poema de Carlos Tê. Talvez a
 
 "Ouvir a mesma canção" talvez seja sobre estar em sintonia e caminhar lado a lado, mesmo quando cada um tem a sua própria banda sonora.
 
-E ali ficou o José, à espera de receber notícias da sua querida Elsa. Não sabia o que o futuro lhes reservava, mas sabia bem o que sentia. Depois de mais de duas décadas de aventuras e diferenças musicais, havia uma coisa que permanecia intacta: a vontade de continuar a caminhar com ela.
+E ali ficou o José, à espera de receber notícias da sua querida Elsa. Não sabia o que o futuro lhes reservava, mas sabia bem o que sentia. Havia uma coisa que permanecia intacta: a vontade de continuar a caminhar com ela.
 
 Ao contrário da "paixão" de que fala Carlos Tê, o verdadeiro amor precisa apenas de encontrar, em cada dia, uma nova razão para continuar a arder.
 
