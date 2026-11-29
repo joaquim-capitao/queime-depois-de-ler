@@ -1,6 +1,8 @@
 # A Paixão (Segundo José)
 
 
+![](https://pub-c38593a6a54c4592b36b762dfb18e232.r2.dev/1000169468.jpg)
+
 
 *"Não se ama alguém que não ouve a mesma canção"*, dizia o poema de Carlos Tê, imortalizado na voz de Rui Veloso.
 
