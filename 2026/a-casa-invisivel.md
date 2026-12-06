@@ -1,6 +1,8 @@
 
 # A Casa Invisível
 
+![](https://pub-c38593a6a54c4592b36b762dfb18e232.r2.dev/cronicas/a-casa-invisivel.jpg)
+
 Na minha busca por casa para alugar em Évora, deparei-me com um anúncio irresistível. Um apartamento espetacular, a um preço bastante simpático, com água, luz, gás e internet incluídos. Só faltava oferecerem o pequeno-almoço e, eventualmente, um mordomo.
 
 Contactei os proprietários e recebi, quase de imediato, um e-mail a dar-me os parabéns: tinha sido selecionado! O e-mail era muito profissional, com o logótipo de uma imobiliária conhecida e fotografias de excelente qualidade. Tudo muito credível. Até demasiado credível.
