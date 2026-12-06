@@ -15,7 +15,7 @@ Parece-te estranho? Não te precipites. Há uma lógica nesta proposta. Imagina 
 
 Mas a genialidade não fica por aqui. O dinheiro não iria para uma conta ali ao virar da esquina. Iria, sim, para uma conta no estrangeiro. Assim se vê que a globalização é uma coisa maravilhosa! Vivemos num mundo sem fronteiras.
 
-Naturalmente, não paguei. Sou um forreta.
+Naturalmente, não paguei. Sou um forreta. Nunca gostei de partilhar as minhas poupanças com trapaceiros.
 
 Ainda assim, tenho de reconhecer algum mérito a esta gente. Identificaram um problema real (a crise da habitação), perceberam o desespero das pessoas que procuram uma casa digna, e decidiram criar um novo modelo de negócio: o arrendamento de casas invisíveis.
 
