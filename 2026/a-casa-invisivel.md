@@ -35,6 +35,3 @@ Resta-me a esperança de que, mais cedo ou mais tarde, os gatunos recebam um alo
 <div align="right">06/12/2026</div>
 
 
-
-#queime-depois-de-ler 
-
