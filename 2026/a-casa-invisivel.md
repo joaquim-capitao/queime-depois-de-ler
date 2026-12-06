@@ -13,19 +13,19 @@ Segundo a mensagem da "imobiliária", para poder visitar o apartamento teria pri
 
 Parece-te estranho? Não sejas precipitado. Há uma lógica nesta proposta. Imagina o embaraço do senhorio se me mostrasse a casa antes de receber o dinheiro. E se eu fugisse com a casa debaixo do braço? Hoje em dia, não se pode confiar em ninguém.
 
-Mas a genialidade do esquema não fica por aqui. O dinheiro não iria para uma conta ali ao virar da esquina. Iria, sim, para uma conta no estrangeiro. A globalização é uma coisa maravilhosa! Vivemos num mundo sem fronteiras.
+Mas a genialidade não fica por aqui. O dinheiro não iria para uma conta ali ao virar da esquina. Iria, sim, para uma conta no estrangeiro. A globalização é uma coisa maravilhosa! Vivemos num mundo sem fronteiras.
 
 Naturalmente, percebi a jogada e não paguei.
 
-Ainda assim, tenho de reconhecer algum mérito a esta gente. Identificaram um problema real (a crise da habitação), acrescentaram-lhe umas fotografias bonitas e umas promessas generosas. E assim criaram um novo modelo de negócio: o arrendamento de casas invisíveis.
+Ainda assim, tenho de reconhecer algum mérito a esta gente. Identificaram um problema real (a crise da habitação), acrescentaram-lhe umas fotografias bonitas e umas promessas generosas, e assim criaram um novo modelo de negócio: o arrendamento de casas invisíveis.
 
-Entretanto, a "imobiliária" continua a enviar-me mensagens diariamente: "Já fez a transferência bancária? Não perca esta oportunidade!" E eu, que sou uma pessoa educada, respondo-lhes todos os dias. Digo-lhes sempre, com a maior delicadeza do mundo, que aguardem pela minha transferência. Não quero que percam a esperança, coitados.
+Entretanto, a "imobiliária" continua a enviar-me mensagens diariamente: _"Já fez a transferência bancária? Não perca esta oportunidade!"_ E eu, que sou uma pessoa educada, respondo-lhes todos os dias. Digo-lhes sempre, com a maior delicadeza do mundo, que aguardem pela minha transferência. Não quero que percam a esperança, coitados.
 
 O jogo tem sido divertido. O problema é que começo a sentir um certo peso na consciência. O que, convenhamos, é extremamente injusto.
 
-Ando há poucos dias a enganar estes burlões e já me sinto mal por isso. Já estas criaturas, que fazem da vigarice uma profissão, devem dormir como bebés, de barriga para cima e sonhos cor de rosa. Realmente, a distribuição moral do sono neste planeta está muito mal feita.
+Ando há poucos dias a enganar estes burlões e já me sinto mal por isso. Por outro lado, estas criaturas, que fazem da vigarice uma profissão, devem dormir como bebés, de barriga para cima e a ter sonhos cor-de-rosa. Realmente, a distribuição moral do sono neste planeta está muito mal feita.
 
-Resta-me a esperança de que, mais cedo ou mais tarde, os gatunos recebam um alojamento gratuito. Um T0 oferecido pelo Estado, onde o pequeno-almoço é gratuito e a porta só abre por fora.
+Resta-me a esperança de que, mais cedo ou mais tarde, estes gatunos recebam um alojamento gratuito. Um T0 oferecido pelo Estado, onde o pequeno-almoço é gratuito e a porta só abre por fora.
 
 
 ---
