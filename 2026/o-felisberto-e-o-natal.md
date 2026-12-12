@@ -38,6 +38,6 @@ Acima de tudo, todos temos o direito de usufruir da vida sem ter de apresentar u
 <div align="Right">Joaquim Capitão</div>
 <div align="Right">13/12/2026</div>
 
-> Nota: É possível que tenhas considerado injusta a comparação entre o Felisberto e um grilo. E com razão. Estudos recentes demonstram que estes pequenos insetos possuem capacidades cognitivas bastante interessantes. Assim sendo, retiro a comparação e apresento as minhas sinceras desculpas à comunidade dos grilos.
+> Nota: É possível que tenhas considerado injusta a comparação entre o Felisberto e um grilo. E com razão. [Estudos recentes](https://elifesciences.org/articles/32763#metrics) demonstram que estes pequenos insetos possuem capacidades cognitivas bastante interessantes. Assim sendo, retiro a comparação e apresento as minhas sinceras desculpas à comunidade dos grilos.
 
 
