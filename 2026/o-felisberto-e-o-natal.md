@@ -8,7 +8,7 @@ Com a aproximação do Natal, as piadinhas do Felisberto tinham um alvo preferen
 
 *"Não festejas o Natal, pois não? Então não devias ter direito ao feriado!"*
 
-Dizia-o com um ar triunfante, como quem acabara de apresentar um argumento irrefutável. Eu, porém, limitava-me a continuar a trabalhar, fiel a uma regra pessoal: nunca discutir com pessoas cuja capacidade cognitiva é semelhante à de um grilo.
+Dizia-o com um ar triunfante, como quem acabara de apresentar um argumento irrefutável. Eu, porém, limitava-me a continuar a trabalhar, pois sou fiel a uma regra muito pessoal: nunca discuto com pessoas cuja capacidade cognitiva é semelhante à de um grilo.
 
 ![](https://pub-c38593a6a54c4592b36b762dfb18e232.r2.dev/cronicas/o-natal.jpg)
 
@@ -37,3 +37,7 @@ Acima de tudo, todos temos o direito de usufruir da vida sem ter de apresentar u
 ---
 <div align="Right">Joaquim Capitão</div>
 <div align="Right">13/12/2026</div>
+
+> Nota: É possível que tenhas considerado injusta a comparação entre o Felisberto e um grilo. E com razão. Estudos recentes demonstram que estes pequenos insetos possuem capacidades cognitivas bastante interessantes. Assim sendo, retiro a comparação e apresento as minhas sinceras desculpas à comunidade dos grilos.
+
+
