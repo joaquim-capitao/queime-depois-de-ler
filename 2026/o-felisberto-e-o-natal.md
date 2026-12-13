@@ -14,7 +14,7 @@ Dizia-o com um ar triunfante, como quem acabara de apresentar um argumento irref
 
 Os anos passaram e, felizmente, já não tenho de aturar o Felisberto. Ainda assim, continuo a cruzar-me, aqui e ali, com o mesmo grau de parvoíce. 
 
-Por incrível que pareça, há quem defenda seriamente que apenas aqueles que montam árvores de plástico e vestem meias com renas podem usufruir do feriado de 25 de dezembro. Segundo os defensores da tese, quem se atreve a descansar nesse dia sem participar nas tradições natalícias está a ser hipócrita e a apropriar-se indevidamente de um privilégio que, aparentemente, pertence aos fiéis do Pai Natal.
+Por incrível que pareça, há quem defenda seriamente que apenas aqueles que montam árvores de plástico e vestem meias com renas podem usufruir do feriado de 25 de dezembro. Segundo os defensores da tese, quem se atreve a descansar nesse dia sem participar nas tradições natalícias está a ser hipócrita e a apropriar-se indevidamente de um privilégio que, aparentemente, pertence aos fãs do Pai Natal.
 
 Ora, antes que alguém me atire à cabeça uma daquelas bolas de vidro com neve lá dentro, convém esclarecer uma coisa: tenho o maior respeito por quem celebra o Natal.
 
