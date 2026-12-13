@@ -22,7 +22,7 @@ Não me incomoda minimamente que comam rabanadas até rebentar, revejam o *Sozin
 
 Simplesmente, o Natal não faz parte da minha herança cultural. Nunca o celebrei e não encontro motivos para começar a fazê-lo. A importância que lhe atribuo é semelhante à que a maioria dos portugueses atribui ao Ramadão ou ao Hanukkah, festividades igualmente celebradas por milhões de pessoas em todo o mundo.
 
-O problema desta teoria absurda, segundo a qual *"se não festejas, não tens direito ao feriado"*, é partir do princípio de que o descanso precisa de um certificado de mérito. Mas se levássemos esta lógica às últimas consequências, o país transformava-se num manicómio de recursos humanos.
+O problema desta teoria absurda, segundo a qual *"se não festejas, não tens direito ao feriado"*, é partir do princípio de que o descanso precisa de um certificado de mérito. Mas se levássemos esta lógica às últimas consequências, seria necessário criar uma *Polícia do Descanso* para fiscalizar cada dia de folga.
 
 No 25 de abril, por exemplo, só poderia ficar em casa quem enfiasse um cravo no cano de uma espingarda. No 10 de junho, o descanso ficaria reservado a quem conseguisse recitar de cor três cantos de _Os Lusíadas_, sem gaguejar e, de preferência, com pronúncia quinhentista. No Carnaval, seria obrigatório apresentar provas de que se sabe sambar.
 
