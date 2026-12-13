@@ -1,7 +1,5 @@
 # O Felisberto e o Natal
 
-![](https://pub-c38593a6a54c4592b36b762dfb18e232.r2.dev/cronicas/o-natal.jpg)
-
 Sempre que chega a época natalícia, lembro-me do Felisberto, um antigo colega de trabalho.
 
 O Felisberto era aquele colega insuportável. O típico indivíduo que passa o dia a provocar os outros, a alimentar intrigas e a fugir ao trabalho, mas que se transforma no funcionário mais dedicado assim que avista o chefe.
@@ -12,6 +10,8 @@ Com a aproximação do Natal, as piadinhas do Felisberto tinham um alvo preferen
 
 Dizia-o com um ar triunfante, como quem acabara de apresentar um argumento irrefutável. Eu, porém, limitava-me a continuar a trabalhar, pois sou fiel a uma regra muito pessoal: nunca discuto com pessoas cuja capacidade cognitiva é semelhante à de um grilo.
 
+![](https://pub-c38593a6a54c4592b36b762dfb18e232.r2.dev/cronicas/o-natal.jpg)
+
 Os anos passaram e, felizmente, já não tenho de aturar o Felisberto. Ainda assim, continuo a cruzar-me, aqui e ali, com o mesmo grau de parvoíce. 
 
 Por incrível que pareça, há quem defenda seriamente que apenas aqueles que montam árvores de plástico e vestem meias com renas podem usufruir do feriado de 25 de dezembro. Segundo os defensores da tese, quem se atreve a descansar nesse dia sem participar nas tradições natalícias está a ser hipócrita e a apropriar-se indevidamente de um privilégio que, aparentemente, pertence aos fãs do Pai Natal.
@@ -19,8 +19,6 @@ Por incrível que pareça, há quem defenda seriamente que apenas aqueles que mo
 Ora, antes que alguém me atire à cabeça uma daquelas bolas de vidro com neve lá dentro, convém esclarecer uma coisa: tenho o maior respeito por quem celebra o Natal.
 
 Não me incomoda minimamente que comam rabanadas até rebentar, revejam o *Sozinho em Casa* pela quadragésima vez ou escutem o George Michael a cantar o melancólico *Last Christmas*.
-
-![](https://giffiles.alphacoders.com/700/7002.gif)
 
 Simplesmente, o Natal não faz parte da minha herança cultural. Nunca o celebrei e não encontro motivos para começar a fazê-lo. A importância que lhe atribuo é semelhante à que a maioria dos portugueses atribui ao Ramadão ou ao Hanukkah, festividades igualmente celebradas por milhões de pessoas em todo o mundo.
 
