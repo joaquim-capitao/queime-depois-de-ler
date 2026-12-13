@@ -30,7 +30,7 @@ A verdade é que, quando se decreta que o país deve parar a 25 de dezembro, nin
 
 Afinal, os feriados existem por uma razão bastante simples: somos seres humanos, não máquinas. E, de vez em quando, precisamos de parar.
 
-Por isso, cada um deve ser livre de decidir o que fazer com aquelas 24 horas. Pode aproveitá-las para dormir até tarde, passear, ler um livro, assistir às peripécias do pequeno Macaulay Culkin ou, simplesmente, não fazer absolutamente nada.
+Por isso, cada um deve decidir o que fazer com aquelas 24 horas. Pode aproveitá-las para dormir até tarde, passear, ler um livro, assistir às peripécias do pequeno Macaulay Culkin ou, simplesmente, não fazer absolutamente nada.
 
 Acima de tudo, todos temos o direito de usufruir da vida sem ter de apresentar uma justificação ao Felisberto ou aos outros fiscais do tempo livre alheio.
 
