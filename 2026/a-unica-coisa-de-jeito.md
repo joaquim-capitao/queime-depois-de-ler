@@ -29,6 +29,3 @@ Acredito que vale a pena amar sem rede, dizer o que sentimos sem grandes cálcul
 
 <div align="right">Joaquim Capitão</div>
 <div align="right">20/12/2026</div>
-
-
-#queime-depois-de-ler 
