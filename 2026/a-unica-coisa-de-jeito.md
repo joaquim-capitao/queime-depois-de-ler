@@ -15,6 +15,8 @@ Fiquei a pensar nisso e cheguei à conclusão de que não podia discordar mais.
 
 Penso precisamente o contrário. É justamente porque a vida é feita de encontros e desencontros, de chegadas e partidas, que faz todo o sentido criar laços fortes. Tão fortes quanto possível.
 
+![](https://pub-c38593a6a54c4592b36b762dfb18e232.r2.dev/cronicas/a-unica-coisa-de-jeito.jpg)
+
 A despedida dói? Dói. Dói a sério. Mas essa dor é o *recibo* do privilégio de termos partilhado a vida com alguém. Se nunca sentimos o peso da ausência, talvez seja porque nunca conhecemos o prazer da presença.
 
 Aliás, demonstrar afeto deve ser a única coisa de jeito que fazemos neste mundo.
