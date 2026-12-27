@@ -25,7 +25,7 @@ Se queremos fazer exercício, podemos começar hoje. O nosso metabolismo não co
 
 As resoluções de Ano Novo têm, aliás, outra característica curiosa. São formuladas com um otimismo que raramente sobrevive ao primeiro contacto com a realidade.
 
-A 1 de janeiro, há quem esteja determinado a acordar às seis da manhã, ir correr e beber dois litros de água. A 2 ou 3 de janeiro, decidem que é melhor adiar o plano para a segunda-feira seguinte. No final do mês, chegam à conclusão de que é melhor deixar tudo para o Ano Novo seguinte.
+A 1 de janeiro, há quem esteja determinado a acordar às seis da manhã, ir correr e beber dois litros de água. A 2 ou 3 de janeiro, decidem que é melhor adiar o plano para a segunda-feira seguinte. No final do mês, chegam à conclusão de que é melhor deixar tudo para o próximo Ano Novo.
 
 Talvez devêssemos aceitar que o dia 1 de janeiro é apenas o dia seguinte ao 31 de dezembro. A única diferença, para muitos, é a ressaca.
 
