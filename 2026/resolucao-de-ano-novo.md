@@ -15,7 +15,7 @@ O Ano Novo é, portanto, uma convenção. É como se, ao chegarmos ao quilómetr
 
 Mas há algo que sempre me fascinou ainda mais: as resoluções de Ano Novo.
 
-Não estou a condenar quem decide mudar de vida. Eu próprio já declarei guerra ao consumo de Bolas de Berlim, embora o conflito esteja longe de ter um desfecho definitivo e se registem frequentes tréguas pelo caminho.
+Não estou a condenar quem decide mudar de vida. Eu próprio já assumi o compromisso de renunciar às Bolas de Berlim (embora a minha força de vontade se revele, por vezes, bastante propensa a recaídas).
 
 Mas o que me surpreende é a convicção de algumas pessoas de que é possível transformar radicalmente a própria existência **de um dia para o outro**. São pessoas que passam onze meses a comer mal, a gastar dinheiro em tralha e a fugir do ginásio, mas acreditam que se tornarão uma versão melhorada de si mesmas no dia 1 de janeiro. Uma espécie de versão 2.0.
 
