@@ -21,7 +21,7 @@ Mas o que me surpreende é a convicção de algumas pessoas de que é possível 
 
 Mas há uma pergunta que se impõe: porque precisamos de um novo ano para fazer aquilo que já sabemos que devemos fazer?
 
-Se queremos fazer exercício, podemos começar hoje. O nosso metabolismo não consulta o calendário gregoriano antes de decidir se queima calorias. Se queremos deixar de fumar, os pulmões agradecem em qualquer mês. Se queremos aprender mandarim, há "professores nativos" (https://www.superprof.pt/le/3862/8333/?id_mat=441&kw=%22cursos%20online%20de%20mandarim%22&utm_source=google&utm_medium=ads_el&utm_campaign=EL_PT_SEARCH_General&gad_source=1&gad_campaignid=11851869977&gbraid=0AAAAABtTFdtMzqOtiluqqNXRtgLeUSfpe) disponíveis na internet durante todo o ano.
+Se queremos fazer exercício, podemos começar hoje. O nosso metabolismo não consulta o calendário gregoriano antes de decidir se queima calorias. Se queremos deixar de fumar, os pulmões agradecem em qualquer mês. Se queremos aprender mandarim, há ["professores nativos"](https://www.superprof.pt/le/3862/8333/?id_mat=441&kw=%22cursos%20online%20de%20mandarim%22&utm_source=google&utm_medium=ads_el&utm_campaign=EL_PT_SEARCH_General&gad_source=1&gad_campaignid=11851869977&gbraid=0AAAAABtTFdtMzqOtiluqqNXRtgLeUSfpe) disponíveis na internet durante todo o ano.
 
 As resoluções de Ano Novo têm, aliás, outra característica curiosa. São formuladas com um otimismo que raramente sobrevive ao primeiro contacto com a realidade.
 
