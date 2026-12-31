@@ -4,11 +4,11 @@ Tu eras pequenino. Tinhas os joelhos esfolados e os olhos cheios de fome. Não d
 
 Mas não havia nada. Havia o silêncio. Aquele silêncio que os pais constroem quando não sabem como descer da montanha da sua própria rigidez. Uma casa cheia de ecos e vazia de aplausos. Até que veio o dia.
 
-O campo de terra batida. As chuteiras apertadas a magoar os dedos. O pó a entrar-te pela garganta. Corrias como quem foge da morte, mas tu não estavas a fugir: estavas a caçar um abraço. E a bola entrou!
+O campo de terra batida. As chuteiras apertadas a magoar os dedos. O pó a entrar-te pela garganta. Corrias como quem foge da morte, mas tu não estavas a fugir. Estavas a caçar um abraço. E a bola entrou!
 
 ![](https://pub-c38593a6a54c4592b36b762dfb18e232.r2.dev/cronicas/ansiedade-de-desmpenho-1.jpg)
 
-Pela primeira vez, ele levantou-se. Ele sorriu. Ele bateu palmas com tanta força que parecia que o mundo recomeçava ali. No fim, colocou-te a mão na cabeça, olhou-te nos olhos e disse: *"Assim, sim. Hoje tiveste valor."*
+Pela primeira vez, ele levantou-se. Sorriu e bateu palmas com tanta força que parecia que o mundo recomeçava ali. No fim, colocou-te a mão na cabeça, olhou-te nos olhos e disse: *"Agora, sim. Hoje tiveste valor."*
 
 _"Hoje"_. Repara bem no pormenor: _hoje_.
 
@@ -27,7 +27,7 @@ Deixa-me dizer-te uma coisa: o teu pai estava errado. Não por ser um vilão. Ma
 
 Por isso, pára de correr. Descalça essas chuteiras.
 
-Tu tens valor quando vences, mas tens exatamente o mesmo valor quando cais no chão. O teu coração bate com a mesma beleza quando acertas e quando fazes asneira. Não precisas de merecer o ar que respiras. Não precisas de ser o melhor do departamento.
+Tu tens valor quando vences, mas tens exatamente o mesmo valor quando cais no chão. O teu coração bate com a mesma beleza quando acertas e quando fazes asneira. Não precisas de merecer o ar que respiras. Não precisas de ser o melhor.
 
 Falha. Por favor, falha. Erra de propósito, só para veres que o teto não desaba por causa disso. E depois, respira fundo.
 
