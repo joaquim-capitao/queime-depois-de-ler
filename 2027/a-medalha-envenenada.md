@@ -2,24 +2,23 @@
 
 Tu eras pequenino. Tinhas os joelhos esfolados e os olhos cheios de fome. Não de comida. Não de brinquedos. Fome daquele olhar. Do olhar dele. Da sua mão a pousar no teu ombro com as palavras: *"tu és o meu rapaz, basta existires para eu me orgulhar de ti."*
 
-Mas não havia nada. Havia o silêncio. Aquele silêncio que os pais constroem quando não sabem como descer da montanha da sua própria rigidez. Uma casa cheia de ecos e vazia de aplausos. Até que veio o dia.
+Mas não havia nada. Havia apenas silêncio. Aquele silêncio que os pais constroem quando não sabem como descer da montanha da sua própria rigidez. Uma casa cheia de ecos e vazia de aplausos. Até que veio o dia.
 
 O campo de terra batida. As chuteiras apertadas a magoar os dedos. O pó a entrar-te pela garganta. Corrias como quem foge da morte, mas tu não estavas a fugir. Estavas a caçar um abraço. E a bola entrou!
 
 ![](https://pub-c38593a6a54c4592b36b762dfb18e232.r2.dev/cronicas/ansiedade-de-desmpenho-1.jpg)
 
-Pela primeira vez, ele levantou-se. Sorriu e bateu palmas com tanta força que parecia que o mundo recomeçava ali. No fim, colocou-te a mão na cabeça, olhou-te nos olhos e disse: *"Agora, sim. Hoje tiveste valor."*
+Pela primeira vez, o teu pai levantou-se. Sorriu e bateu palmas com tanta força que parecia que o mundo recomeçava ali. No fim, colocou-te a mão na cabeça, olhou-te nos olhos e disse: *"Agora, sim. Agora tiveste valor."*
 
-_"Hoje"_. Repara bem no pormenor: _hoje_.
+_"Agora"_. Repara bem no pormenor: _agora_.
 
 Aí, no peito frágil de uma criança que só queria colo, nasceu um veneno: *"Eu só serei amado se vencer. Se não marcar o golo, não existo. Para ser amado, tenho de me esforçar muito."* 
 
-Entretanto, cresceste. O campo de terra batida transformou-se num escritório com luz fluorescente. Mas o medo é rigorosamente o mesmo. É por isso que relês um e-mail catorze vezes antes de carregar no "enviar". Uma apresentação de PowerPoint é uma final da Taça dos Campeões. Um erro mínimo dá-te a certeza aterradora de que vão descobrir que não prestas para nada. O teu cérebro de miúdo em pânico ainda te avisa que, se falhares, voltas a perder o pai. 
+Entretanto, cresceste. O campo de terra batida transformou-se num escritório com luz fluorescente. Mas o medo é rigorosamente o mesmo. É por isso que relês um e-mail dez vezes antes de carregar no "enviar". Uma apresentação de PowerPoint é uma final da Taça dos Campeões. Um erro mínimo dá-te a certeza aterradora de que vão descobrir que não prestas para nada. O teu cérebro de criança em pânico ainda te avisa que, se falhares, voltas a perder o pai. 
 
 ![](https://pub-c38593a6a54c4592b36b762dfb18e232.r2.dev/cronicas/ansiedade-de-desempenho-2.jpg)
 
-
-Chamam-lhe **"Ansiedade de Desempenho"**. Um termo técnico, certamente cunhado por especialistas de bata branca e óculos fundo de garrafa. Todos os venenos precisam de rótulo. O nome, no entanto, é irrelevante. O nome não cura nada. O que importa é que estás exausto.
+Chamam-lhe **"Ansiedade de Desempenho"**, um termo técnico, certamente cunhado por especialistas de bata branca e óculos fundo de garrafa. Todos os venenos precisam de rótulo. O nome, no entanto, é irrelevante. O nome não cura nada. O que importa é que estás exausto.
 
 Estás exausto porque corres, todos os dias, uma maratona sem fim. O teu peito aperta, o ar falta, e tu continuas a exigir a ti próprio a perfeição. A perfeição que julgas ser o preço da entrada no coração dos outros.
 
