@@ -33,6 +33,6 @@ Concluo, portanto, que o friorento não deveria dizer: *“Fecha a janela. Só p
 <div align="right">Joaquim Capitão</div>
 <div align="right">07/08/2026</div>
 
-#queime-depois-de-ler 
+
 
 
